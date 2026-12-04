@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Données générées
+captures/*
+exports/*
+saved_looks/*
+!captures/.gitkeep
+!exports/.gitkeep
+!saved_looks/.gitkeep
+
+# Modèle MediaPipe (téléchargé au premier lancement)
+assets/models/*.task
