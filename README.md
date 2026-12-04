@@ -1,4 +1,4 @@
-# 💄 Virtual Makeup Assistant — Sujet 6 : Landmark Tracking
+# 💄 Virtual Makeup Assistant 
 
 Application de maquillage virtuel en temps réel (webcam ou vidéo locale). Les effets sont ancrés sur les
 468 landmarks de **MediaPipe Face Mesh** : ils suivent le visage, ses rotations et ses expressions.
